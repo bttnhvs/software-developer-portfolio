@@ -9,7 +9,7 @@ export const SITE = {
    * Formspree form endpoint, e.g. "https://formspree.io/f/abcdwxyz".
    * Leave empty until the Formspree form is created – the form then shows a fallback message.
    */
-  formspreeEndpoint: '',
+  formspreeEndpoint: 'https://formspree.io/f/mzerkbpk',
   /** URL of the small-business website. Leave empty to hide the "Small business owner?" line. */
   smallBusinessSiteUrl: '',
 } as const;
